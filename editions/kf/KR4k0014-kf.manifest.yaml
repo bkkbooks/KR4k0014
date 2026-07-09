@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0014/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0014/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0014_000-kf.yaml, hash: 'sha256:2ff13b71f14ab571de5aabec4a32c6a7570d522b7f6c926c1f5a48c8830d418b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0014_000-kf.markers.yaml, hash: 'sha256:9a0d26bc9e31a5187f664ed2d3e6f0dca0fa80db74b2425866fa49d46806fbd0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0014_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 3851
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 五代新說
+  identifiers:
+    krp: KR4k0014
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0014.xml
+  edition:
+    short: kf
+hash: sha256:b863efce8dc2cbeb295c179753f5eb173834eefba87768a0081b6a7efca6573a
